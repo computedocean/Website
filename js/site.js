@@ -6,7 +6,7 @@
   if (year) year.textContent = String(new Date().getFullYear());
 
   /* Highlight the nav link for the section in view */
-  var links = Array.prototype.slice.call(document.querySelectorAll(".nav-links a[href^='#']"));
+  var links = Array.prototype.slice.call(document.querySelectorAll("nav[data-ts-menu] a[href^='#']:not([rel~=home])"));
   var sections = links
     .map(function (a) { return document.querySelector(a.getAttribute("href")); })
     .filter(Boolean);
@@ -24,6 +24,24 @@
       });
     }, { rootMargin: "-40% 0px -55% 0px" });
     sections.forEach(function (s) { observer.observe(s); });
+  }
+
+  /* Grow the career bars once they scroll into view. Without JS or with
+     reduced motion they are simply drawn at full length. */
+  var track = document.querySelector(".track");
+  var calm = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (track && !calm && "IntersectionObserver" in window) {
+    var r = track.getBoundingClientRect();
+    if (r.top > window.innerHeight) {
+      track.classList.add("is-waiting");
+      var grow = new IntersectionObserver(function (entries) {
+        if (entries[0].isIntersecting) {
+          track.classList.remove("is-waiting");
+          grow.disconnect();
+        }
+      }, { threshold: 0.4 });
+      grow.observe(track);
+    }
   }
 
   /* Visitor counter via GoatCounter.

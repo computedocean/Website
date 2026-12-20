@@ -6,363 +6,361 @@
   <title>Michael Dallman — IT Infrastructure & Windows Support Engineer</title>
   <meta name="description" content="Michael Dallman is an IT infrastructure and Windows support engineer in San Antonio, TX with nearly 30 years of experience across Windows Server, Microsoft 365, AWS and Azure.">
   <meta name="author" content="Michael Dallman">
-  <meta name="theme-color" content="#0D1424">
+  <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="favicon.png">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <!-- Figtree and Anybody, embedded. Licence: css/OFL.txt -->
+  <link rel="stylesheet" href="css/font.css">
+  <link rel="stylesheet" href="css/menu.css">
   <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
 
 <a class="skip" href="#about">Skip to content</a>
 
-<header class="nav" id="top">
-  <div class="wrap nav-inner">
-    <a class="brand" href="#top" aria-label="Michael Dallman, back to top">
-      <span class="brand-mark" aria-hidden="true"></span>
-      <span>Michael Dallman</span>
+<!-- Opening ------------------------------------------------------------ -->
+<header class="ts-dispatch opening" id="top">
+  <nav class="menu" data-ts-menu aria-label="Sections">
+    <a href="#top" rel="home">Michael Dallman</a>
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#credentials">Credentials</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact" data-ts-keep>Contact</a>
+  </nav>
+
+  <a class="work" href="#about" aria-label="About Michael Dallman">
+    <img src="images/profilepic.jpg" width="1024" height="1024" alt="Illustrated avatar of Michael Dallman in a black hoodie, holding a laptop">
+  </a>
+
+  <h1 class="title"><span class="line">IT infrastructure &amp;</span> <span class="line">Windows support engineer</span></h1>
+
+  <div class="context">
+    <p>
+      Nearly thirty years keeping Windows servers, Microsoft 365 and cloud
+      workloads running for the people who depend on them, from enterprise
+      hosting at Rackspace to a multi-location dealership group. Based in
+      San Antonio, Texas.
+    </p>
+    <p class="actions">
+      <a class="ts-button" href="#experience">View experience</a>
+      <a href="https://github.com/computedocean" rel="me noopener" target="_blank">GitHub</a>
+      <a href="https://www.linkedin.com/in/michael-dallman-21b22355/" rel="me noopener" target="_blank">LinkedIn</a>
+    </p>
+  </div>
+
+  <div class="other">
+    <a class="story story-lead" href="#role-cavender">
+      <span class="story-title">Most recently, infrastructure at Cavender Auto Group</span>
+      <span class="story-text">Microsoft 365, Entra ID, SentinelOne and Sophos across every dealership location, 2024 to 2026.</span>
     </a>
-    <nav aria-label="Sections">
-      <ul class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#credentials">Credentials</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
+    <a class="story" href="#role-rackspace">
+      <span class="story-title">Sixteen years at Rackspace</span>
+      <span class="story-text">99.9% SLA compliance for clients including Hawaiian Airlines, AON and Metro Bank.</span>
+    </a>
+    <a class="story" href="#credentials">
+      <span class="story-title">Certified on AWS and Azure</span>
+      <span class="story-text">Plus five Microsoft Applied Skills in security, networking and monitoring.</span>
+    </a>
+    <a class="story" href="#projects">
+      <span class="story-title">This page began as the Azure Resume Challenge</span>
+      <span class="story-text">See how it is served today.</span>
+    </a>
   </div>
 </header>
 
-<main>
+<main class="flow">
 
-  <!-- Hero ------------------------------------------------------------- -->
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <div class="hero-copy">
-        <p class="hero-kicker">San Antonio, TX</p>
-        <h1>Michael Dallman</h1>
-        <p class="hero-role">IT Infrastructure &amp; Windows Support Engineer</p>
-        <p class="hero-lede">
-          Nearly thirty years keeping Windows servers, Microsoft 365 and cloud
-          workloads running for the people who depend on them, from enterprise
-          hosting at Rackspace to a multi-location dealership group. Experienced
-          with Azure and AWS.
-        </p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="#experience">View resume</a>
-          <a class="btn" href="https://github.com/computedocean" rel="me noopener" target="_blank">GitHub</a>
-          <a class="btn" href="https://www.linkedin.com/in/michael-dallman-21b22355/" rel="me noopener" target="_blank">LinkedIn</a>
-        </div>
-      </div>
-
-      <!-- Live architecture of this very page -->
-      <figure class="stack" aria-labelledby="stack-title">
-        <figcaption id="stack-title" class="stack-title">
-          <span>How this page is served</span>
-          <span class="stack-status"><i aria-hidden="true"></i>live</span>
-        </figcaption>
-
-        <svg class="stack-svg" viewBox="0 0 440 250" role="img" aria-label="Diagram: your browser loads this page from GitHub Pages, and GoatCounter records the visit.">
-          <defs>
-            <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-              <path d="M0,0 L8,4 L0,8 z" fill="currentColor"/>
-            </marker>
-          </defs>
-
-          <!-- edges -->
-          <g class="edges" fill="none" stroke="currentColor" stroke-width="1.25">
-            <path id="e1" d="M104,72 H196" marker-end="url(#arrow)"/>
-            <path id="e2" d="M78,100 V152 Q78,178 104,178 H196" marker-end="url(#arrow)"/>
-          </g>
-
-          <!-- nodes -->
-          <g class="node">
-            <rect x="12" y="44" width="92" height="56" rx="6"/>
-            <text x="58" y="66" text-anchor="middle">Your</text>
-            <text x="58" y="84" text-anchor="middle">browser</text>
-          </g>
-          <g class="node">
-            <rect x="198" y="44" width="230" height="56" rx="6"/>
-            <text x="313" y="66" text-anchor="middle">GitHub Pages</text>
-            <text x="313" y="84" text-anchor="middle" class="sub">this HTML, built from main</text>
-          </g>
-          <g class="node node-accent">
-            <rect x="198" y="150" width="230" height="56" rx="6"/>
-            <text x="313" y="172" text-anchor="middle">GoatCounter</text>
-            <text x="313" y="190" text-anchor="middle" class="sub">records the visit, no cookies</text>
-          </g>
-
-          <!-- packets -->
-          <circle class="packet p1" r="3.5"/>
-          <circle class="packet p2" r="3.5"/>
-
-          <!-- CI/CD footnote -->
-          <text x="12" y="238" class="footnote">redeployed by GitHub Pages on every push to main</text>
-        </svg>
-
-        <!-- Set data-goatcounter to your GoatCounter site code (the part before .goatcounter.com). -->
-        <p class="visits" data-goatcounter="dallman" hidden>
-          <span id="counter">—</span> visits so far
-        </p>
-      </figure>
-    </div>
+  <!-- Numbers ---------------------------------------------------------- -->
+  <section class="numbers" aria-label="At a glance">
+    <dl>
+      <div><dt>years in IT</dt><dd>29</dd></div>
+      <div><dt>years at Rackspace</dt><dd>16</dd></div>
+      <div><dt>mean-time-to-respond SLA compliance at Rackspace</dt><dd>99.9%</dd></div>
+      <div><dt>of escalated tickets resolved</dt><dd>95%</dd></div>
+    </dl>
   </section>
 
   <!-- About ------------------------------------------------------------ -->
-  <section class="section" id="about">
-    <div class="wrap section-grid">
-      <h2>About</h2>
-      <div class="section-body">
-        <div class="about">
-          <img class="portrait" src="images/profilepic.jpg" width="160" height="160" alt="Michael Dallman">
-          <div>
-            <p>
-              I'm an IT infrastructure and Windows support engineer with nearly
-              30 years of experience, including a 16-year tenure at Rackspace
-              supporting enterprise clients such as Hawaiian Airlines, AON and
-              Metro Bank.
-            </p>
-            <p>
-              Most recently I administered Microsoft 365, Active Directory,
-              Microsoft Entra ID and cloud infrastructure for a multi-location
-              dealership group, with hands-on work across Azure and
-              Rackspace Cloud. I'm skilled in PowerShell automation and
-              cybersecurity operations, and I'm good at translating technical
-              solutions for the people who have to live with them, while
-              keeping service levels high.
-            </p>
-          </div>
-        </div>
-        <dl class="facts">
-          <div><dt>Years in IT</dt><dd>29</dd></div>
-          <div><dt>Years at Rackspace</dt><dd>16</dd></div>
-          <div><dt>Cloud certifications earned</dt><dd>3</dd></div>
-        </dl>
-      </div>
+  <section class="about" id="about">
+    <h2 class="heading">About</h2>
+    <div class="about-body">
+      <p class="about-lead">
+        I'm an IT infrastructure and Windows support engineer with nearly
+        30 years of experience, including a 16-year tenure at Rackspace
+        supporting enterprise clients such as Hawaiian Airlines, AON and
+        Metro Bank.
+      </p>
+      <p>
+        Most recently I administered Microsoft 365, Active Directory,
+        Microsoft Entra ID and cloud infrastructure for a multi-location
+        dealership group, with hands-on work across Azure and
+        Rackspace Cloud. I'm skilled in PowerShell automation and
+        cybersecurity operations, and I'm good at translating technical
+        solutions for the people who have to live with them, while
+        keeping service levels high.
+      </p>
+    </div>
+  </section>
+
+  <!-- Career at scale -------------------------------------------------- -->
+  <section class="career" aria-labelledby="career-title">
+    <h2 class="heading" id="career-title">Twenty-nine years, to scale</h2>
+    <!-- Widths are months from Jan 1997 to Aug 2026 (355 in all). -->
+    <div class="track" style="--total: 355">
+      <a class="seg" href="#role-margon"      style="--s: 0;   --l: 36"  data-k="margon"    tabindex="-1" aria-hidden="true"></a>
+      <a class="seg" href="#role-northrop"    style="--s: 36;  --l: 48"  data-k="northrop"  tabindex="-1" aria-hidden="true"></a>
+      <a class="seg" href="#role-lifemasters" style="--s: 96;  --l: 24"  data-k="lifemasters" tabindex="-1" aria-hidden="true"></a>
+      <a class="seg" href="#role-rackspace"   style="--s: 123; --l: 196" data-k="rackspace" tabindex="-1" aria-hidden="true"></a>
+      <a class="seg seg-now" href="#role-cavender" style="--s: 326; --l: 29" data-k="cavender" tabindex="-1" aria-hidden="true"></a>
+    </div>
+    <ol class="track-labels">
+      <li style="--s: 0"   data-row="a"><a href="#role-margon"      data-k="margon"><b>Margon</b> 1997–2000</a></li>
+      <li style="--s: 36"  data-row="b"><a href="#role-northrop"    data-k="northrop"><b>Northrop Grumman</b> 2000–2004</a></li>
+      <li style="--s: 96"  data-row="a"><a href="#role-lifemasters" data-k="lifemasters"><b>LifeMasters</b> 2005–2007</a></li>
+      <li style="--s: 123" data-row="b"><a href="#role-rackspace"   data-k="rackspace"><b>Rackspace</b> 2007–2023</a></li>
+      <li style="--s: 326" data-row="a" class="end"><a href="#role-cavender" data-k="cavender"><b>Cavender Auto Group</b> 2024–2026</a></li>
+    </ol>
+  </section>
+
+  <!-- Experience ------------------------------------------------------- -->
+  <section class="experience" id="experience">
+    <h2 class="heading">Experience</h2>
+
+    <article class="role role-lead" id="role-cavender">
+      <p class="when"><time datetime="2024-03">Mar 2024</time> – <time datetime="2026-08">Aug 2026</time></p>
+      <h3>Help Desk Level II / Infrastructure Engineer</h3>
+      <p class="where">Cavender Auto Group</p>
+      <ul class="bullets">
+        <li>Provided Tier 2 support for end users across multiple dealership locations, remote and onsite, while keeping customer satisfaction and service levels high.</li>
+        <li>Administered Microsoft 365, Active Directory, Microsoft Entra ID, Exchange Online, SharePoint Online and Microsoft Teams.</li>
+        <li>Managed infrastructure issues involving servers, networking, VPN connectivity, endpoint management and cloud services.</li>
+        <li>Developed and maintained PowerShell automation scripts that streamlined administrative tasks.</li>
+        <li>Deployed and managed SentinelOne endpoint detection and response across company endpoints and servers, and managed Sophos firewalls at every location through Sophos Central.</li>
+        <li>Worked with Arctic Wolf Managed Detection and Response, including regular security reviews of threats, incidents, posture and remediation.</li>
+        <li>Troubleshot complex authentication, networking, cloud and business-application issues, coordinating with vendors and internal teams to resolve incidents.</li>
+        <li>Wrote and maintained technical documentation, procedures and knowledge base articles, and assisted with infrastructure modernization and cloud adoption projects.</li>
+      </ul>
+    </article>
+
+    <article class="role role-second" id="role-rackspace">
+      <p class="when"><time datetime="2007-04">Apr 2007</time> – <time datetime="2023-08">Aug 2023</time></p>
+      <h3>Support Engineer IV</h3>
+      <p class="where">Rackspace Managed Hosting</p>
+      <ul class="bullets">
+        <li>Maintained 99.9% compliance with the mean-time-to-respond SLA across a 16-year tenure.</li>
+        <li>Resolved 95% of escalated support tickets, handling the complex cases for enterprise clients including Hawaiian Airlines, AON and Metro Bank.</li>
+        <li>Improved the stability and security of customer infrastructure through a proactive approach to safeguarding and optimizing environments.</li>
+        <li>Mentored junior technicians, fostering a culture of continuous learning within the team.</li>
+        <li>Spearheaded new automated processes that reduced manual work and improved the support team's efficiency and service delivery.</li>
+      </ul>
+    </article>
+
+    <div class="earlier">
+      <article class="role" id="role-lifemasters">
+        <p class="when"><time datetime="2005-01">Jan 2005</time> – <time datetime="2007-01">Jan 2007</time></p>
+        <h3>Support Center System Engineer</h3>
+        <p class="where">LifeMasters Supported Selfcare</p>
+        <ul class="bullets">
+          <li>Managed the expansion of call center infrastructure, overseeing the build-out of servers, workstations and networking for uninterrupted operations.</li>
+          <li>Implemented a Windows software update system and integrated voicemail with email.</li>
+          <li>Deployed a Unified Modular Messaging server, bringing email, voicemail and messaging into one channel.</li>
+          <li>Rolled out and secured wireless access points across the organization.</li>
+          <li>Led help desk operations, delivering rapid issue resolution for end users.</li>
+        </ul>
+      </article>
+      <article class="role" id="role-northrop">
+        <p class="when"><time datetime="2000-01">Jan 2000</time> – <time datetime="2004-01">Jan 2004</time></p>
+        <h3>System Administrator II</h3>
+        <p class="where">Northrop Grumman Information Technology</p>
+        <ul class="bullets">
+          <li>Ran a mixed Windows NT 4.0 and Windows 2000 server environment to security best practices.</li>
+          <li>Implemented critical enhancements to the Air Force Training Integrated Management System (AF-TIMS), improving training efficiency and data accuracy.</li>
+          <li>Administered and optimized SQL databases, cutting query response times by 20%.</li>
+          <li>Led server upgrade and data migration projects that reduced downtime by 30%.</li>
+          <li>Managed Windows clusters, delivering 99.9% uptime for critical applications.</li>
+        </ul>
+      </article>
+      <article class="role" id="role-margon">
+        <p class="when"><time datetime="1997-01">Jan 1997</time> – <time datetime="2000-01">Jan 2000</time></p>
+        <h3>Subject Matter Expert I</h3>
+        <p class="where">Margon, Inc.</p>
+        <ul class="bullets">
+          <li>Improved server efficiency and reliability, minimizing downtime.</li>
+          <li>Provided workstation troubleshooting and comprehensive computer support for staff.</li>
+          <li>Revamped Word macros, speeding up document processing and accuracy.</li>
+          <li>Drove improvements to the help desk database that led to faster issue resolution.</li>
+        </ul>
+      </article>
     </div>
   </section>
 
   <!-- Skills ----------------------------------------------------------- -->
-  <section class="section" id="skills">
-    <div class="wrap section-grid">
-      <h2>Skills</h2>
-      <div class="section-body skills">
-        <div class="skill-group">
-          <h3>Cloud and virtualization</h3>
-          <ul class="tags">
-            <li>AWS</li><li>Azure</li><li>Rackspace Cloud</li><li>VMware</li><li>Hyper-V</li>
-          </ul>
-        </div>
-        <div class="skill-group">
-          <h3>Windows platform</h3>
-          <ul class="tags">
-            <li>Windows Server 2008–2022</li><li>Windows Clusters</li><li>Active Directory</li>
-            <li>Microsoft Entra ID</li><li>Microsoft 365</li><li>Exchange Online</li>
-            <li>IIS</li><li>SQL Server</li><li>SQL Availability Groups</li><li>SSL and certificates</li>
-          </ul>
-        </div>
-        <div class="skill-group">
-          <h3>Automation and monitoring</h3>
-          <ul class="tags">
-            <li>PowerShell</li><li>SCOM</li><li>Nimbus</li><li>Azure Monitor</li>
-          </ul>
-        </div>
-        <div class="skill-group">
-          <h3>Security</h3>
-          <ul class="tags">
-            <li>SentinelOne EDR</li><li>Sophos Central</li><li>Sophos firewalls</li><li>Sophos Anti-Virus</li>
-            <li>Arctic Wolf MDR</li><li>Microsoft Sentinel</li><li>Defender for Cloud</li>
-          </ul>
-        </div>
-      </div>
+  <section class="skills" id="skills">
+    <h2 class="heading">Skills</h2>
+    <div class="skill-group">
+      <h3>Windows platform</h3>
+      <ul>
+        <li>Windows Server 2008–2022</li><li>Windows Clusters</li><li>Active Directory</li>
+        <li>Microsoft Entra ID</li><li>Microsoft 365</li><li>Exchange Online</li>
+        <li>IIS</li><li>SQL Server</li><li>SQL Availability Groups</li><li>SSL and certificates</li>
+      </ul>
     </div>
-  </section>
-
-  <!-- Experience ------------------------------------------------------- -->
-  <section class="section" id="experience">
-    <div class="wrap section-grid">
-      <h2>Experience</h2>
-      <ol class="timeline section-body">
-        <li>
-          <p class="when"><time datetime="2024-03">Mar 2024</time> – <time datetime="2026-08">Aug 2026</time></p>
-          <h3>Help Desk Level II / Infrastructure Engineer</h3>
-          <p class="where">Cavender Auto Group</p>
-          <ul class="bullets">
-            <li>Provided Tier 2 support for end users across multiple dealership locations, remote and onsite, while keeping customer satisfaction and service levels high.</li>
-            <li>Administered Microsoft 365, Active Directory, Microsoft Entra ID, Exchange Online, SharePoint Online and Microsoft Teams.</li>
-            <li>Managed infrastructure issues involving servers, networking, VPN connectivity, endpoint management and cloud services.</li>
-            <li>Developed and maintained PowerShell automation scripts that streamlined administrative tasks.</li>
-            <li>Deployed and managed SentinelOne endpoint detection and response across company endpoints and servers, and managed Sophos firewalls at every location through Sophos Central.</li>
-            <li>Worked with Arctic Wolf Managed Detection and Response, including regular security reviews of threats, incidents, posture and remediation.</li>
-            <li>Troubleshot complex authentication, networking, cloud and business-application issues, coordinating with vendors and internal teams to resolve incidents.</li>
-            <li>Wrote and maintained technical documentation, procedures and knowledge base articles, and assisted with infrastructure modernization and cloud adoption projects.</li>
-          </ul>
-        </li>
-        <li>
-          <p class="when"><time datetime="2007-04">Apr 2007</time> – <time datetime="2023-08">Aug 2023</time></p>
-          <h3>Support Engineer IV</h3>
-          <p class="where">Rackspace Managed Hosting</p>
-          <ul class="bullets">
-            <li>Maintained 99.9% compliance with the mean-time-to-respond SLA across a 16-year tenure.</li>
-            <li>Resolved 95% of escalated support tickets, handling the complex cases for enterprise clients including Hawaiian Airlines, AON and Metro Bank.</li>
-            <li>Improved the stability and security of customer infrastructure through a proactive approach to safeguarding and optimizing environments.</li>
-            <li>Mentored junior technicians, fostering a culture of continuous learning within the team.</li>
-            <li>Spearheaded new automated processes that reduced manual work and improved the support team's efficiency and service delivery.</li>
-          </ul>
-        </li>
-        <li>
-          <p class="when"><time datetime="2005-01">Jan 2005</time> – <time datetime="2007-01">Jan 2007</time></p>
-          <h3>Support Center System Engineer</h3>
-          <p class="where">LifeMasters Supported Selfcare</p>
-          <ul class="bullets">
-            <li>Managed the expansion of call center infrastructure, overseeing the build-out of servers, workstations and networking for uninterrupted operations.</li>
-            <li>Implemented a Windows software update system and integrated voicemail with email.</li>
-            <li>Deployed a Unified Modular Messaging server, bringing email, voicemail and messaging into one channel.</li>
-            <li>Rolled out and secured wireless access points across the organization.</li>
-            <li>Led help desk operations, delivering rapid issue resolution for end users.</li>
-          </ul>
-        </li>
-        <li>
-          <p class="when"><time datetime="2000-01">Jan 2000</time> – <time datetime="2004-01">Jan 2004</time></p>
-          <h3>System Administrator II</h3>
-          <p class="where">Northrop Grumman Information Technology</p>
-          <ul class="bullets">
-            <li>Ran a mixed Windows NT 4.0 and Windows 2000 server environment to security best practices.</li>
-            <li>Implemented critical enhancements to the Air Force Training Integrated Management System (AF-TIMS), improving training efficiency and data accuracy.</li>
-            <li>Administered and optimized SQL databases, cutting query response times by 20%.</li>
-            <li>Led server upgrade and data migration projects that reduced downtime by 30%.</li>
-            <li>Managed Windows clusters, delivering 99.9% uptime for critical applications.</li>
-          </ul>
-        </li>
-        <li>
-          <p class="when"><time datetime="1997-01">Jan 1997</time> – <time datetime="2000-01">Jan 2000</time></p>
-          <h3>Subject Matter Expert I</h3>
-          <p class="where">Margon, Inc.</p>
-          <ul class="bullets">
-            <li>Improved server efficiency and reliability, minimizing downtime.</li>
-            <li>Provided workstation troubleshooting and comprehensive computer support for staff.</li>
-            <li>Revamped Word macros, speeding up document processing and accuracy.</li>
-            <li>Drove improvements to the help desk database that led to faster issue resolution.</li>
-          </ul>
-        </li>
-      </ol>
+    <div class="skill-group">
+      <h3>Security</h3>
+      <ul>
+        <li>SentinelOne EDR</li><li>Sophos Central</li><li>Sophos firewalls</li><li>Sophos Anti-Virus</li>
+        <li>Arctic Wolf MDR</li><li>Microsoft Sentinel</li><li>Defender for Cloud</li>
+      </ul>
+    </div>
+    <div class="skill-group">
+      <h3>Cloud and virtualization</h3>
+      <ul>
+        <li>AWS</li><li>Azure</li><li>Rackspace Cloud</li><li>VMware</li><li>Hyper-V</li>
+      </ul>
+    </div>
+    <div class="skill-group">
+      <h3>Automation and monitoring</h3>
+      <ul>
+        <li>PowerShell</li><li>SCOM</li><li>Nimbus</li><li>Azure Monitor</li>
+      </ul>
     </div>
   </section>
 
   <!-- Credentials ------------------------------------------------------ -->
-  <section class="section" id="credentials">
-    <div class="wrap section-grid">
-      <h2>Credentials</h2>
-      <div class="section-body">
-        <ul class="certs">
-          <li>
-            <a class="cert" href="https://www.credly.com/badges/943e5552-bb92-492a-a4cb-957b0a10040b/public_url" target="_blank" rel="noopener">
-              <span class="cert-issuer">Amazon Web Services</span>
-              <span class="cert-name">Certified Solutions Architect – Associate</span>
-              <span class="cert-meta"><time datetime="2023-08">Aug 2023</time><span>Expired Aug 2026</span><span>Verify on Credly</span></span>
-            </a>
-          </li>
-          <li>
-            <a class="cert" href="https://www.credly.com/badges/e94eab35-8118-4b06-90ff-e79796d1928b/public_url" target="_blank" rel="noopener">
-              <span class="cert-issuer">Amazon Web Services</span>
-              <span class="cert-name">Certified Cloud Practitioner</span>
-              <span class="cert-meta"><time datetime="2021-07">Jul 2021</time><span>Verify on Credly</span></span>
-            </a>
-          </li>
-          <li>
-            <a class="cert" href="https://www.credly.com/badges/7a72560d-3eca-4ebf-a0c9-51351a9d52dc/public_url" target="_blank" rel="noopener">
-              <span class="cert-issuer">Microsoft</span>
-              <span class="cert-name">Azure Administrator Associate</span>
-              <span class="cert-meta"><time datetime="2021-04">Apr 2021</time><span>Expired Oct 2026</span><span>Verify on Credly</span></span>
-            </a>
-          </li>
-        </ul>
+  <section class="credentials" id="credentials">
+    <h2 class="heading">Certifications</h2>
+    <ul class="certs">
+      <li>
+        <a class="cert" href="https://www.credly.com/badges/943e5552-bb92-492a-a4cb-957b0a10040b/public_url" target="_blank" rel="noopener">
+          <span class="cert-issuer">Amazon Web Services</span>
+          <span class="cert-name">Certified Solutions Architect – Associate</span>
+          <span class="cert-meta">Earned <time datetime="2023-08">Aug 2023</time>, expired Aug 2026. Verify on Credly</span>
+        </a>
+      </li>
+      <li>
+        <a class="cert" href="https://www.credly.com/badges/7a72560d-3eca-4ebf-a0c9-51351a9d52dc/public_url" target="_blank" rel="noopener">
+          <span class="cert-issuer">Microsoft</span>
+          <span class="cert-name">Azure Administrator Associate</span>
+          <span class="cert-meta">Earned <time datetime="2021-04">Apr 2021</time>, expired Oct 2026. Verify on Credly</span>
+        </a>
+      </li>
+      <li>
+        <a class="cert" href="https://www.credly.com/badges/e94eab35-8118-4b06-90ff-e79796d1928b/public_url" target="_blank" rel="noopener">
+          <span class="cert-issuer">Amazon Web Services</span>
+          <span class="cert-name">Certified Cloud Practitioner</span>
+          <span class="cert-meta">Earned <time datetime="2021-07">Jul 2021</time>. Verify on Credly</span>
+        </a>
+      </li>
+    </ul>
+  </section>
 
-        <div class="cred-group">
-          <h3>Microsoft Applied Skills</h3>
-          <ul class="cred-list">
-            <li>Configure SIEM security operations using Microsoft Sentinel</li>
-            <li>Secure Azure services and workloads with Microsoft Defender for Cloud regulatory compliance controls</li>
-            <li>Configure secure access to your workloads using Azure networking</li>
-            <li>Secure storage for Azure Files and Azure Blob Storage</li>
-            <li>Deploy and configure Azure Monitor</li>
-          </ul>
-        </div>
-
-        <div class="cred-group">
-          <h3>Education</h3>
-          <p class="edu">
-            <span>Associate of Science, Microcomputer Specialist</span>
-            <span class="where">San Antonio College, San Antonio, TX</span>
-          </p>
-        </div>
-      </div>
+  <!-- Applied skills and education ------------------------------------ -->
+  <section class="learning" aria-labelledby="applied-title">
+    <div>
+      <h2 class="heading heading-small" id="applied-title">Microsoft Applied Skills</h2>
+      <ul class="bullets">
+        <li>Configure SIEM security operations using Microsoft Sentinel</li>
+        <li>Secure Azure services and workloads with Microsoft Defender for Cloud regulatory compliance controls</li>
+        <li>Configure secure access to your workloads using Azure networking</li>
+        <li>Secure storage for Azure Files and Azure Blob Storage</li>
+        <li>Deploy and configure Azure Monitor</li>
+      </ul>
+    </div>
+    <div>
+      <h2 class="heading heading-small">Education</h2>
+      <p class="edu">
+        Associate of Science, Microcomputer Specialist<br>
+        <span class="where">San Antonio College, San Antonio, TX</span>
+      </p>
     </div>
   </section>
 
-  <!-- Projects --------------------------------------------------------- -->
-  <section class="section" id="projects">
-    <div class="wrap section-grid">
-      <h2>Projects</h2>
-      <div class="section-body">
-        <article class="project">
-          <div class="project-head">
-            <h3>Azure Resume Challenge</h3>
-            <p class="when"><time datetime="2022-04">Apr 2022</time></p>
-          </div>
-          <p>
-            A Cloud Guru's challenge caught my eye while I was studying for the
-            AZ-900, and it turned out to be the right way to put everything I'd
-            learned into one working thing. The first version of this site was
-            built for it; today the page is served by GitHub Pages, but it
-            started here.
-          </p>
-          <ul class="project-parts">
-            <li><strong>Frontend</strong> — static HTML and CSS hosted in Azure Blob Storage and delivered through Azure CDN.</li>
-            <li><strong>Backend</strong> — a serverless HTTP-triggered Azure Function.</li>
-            <li><strong>Visitor counter</strong> — the Function read and incremented a count stored in Azure Cosmos DB.</li>
-            <li><strong>Delivery</strong> — GitHub Actions deployed on every push, with separate triggers for the frontend and backend.</li>
-          </ul>
-          <p class="project-links">
-            <a href="https://github.com/computedocean/Website" target="_blank" rel="noopener">Source on GitHub</a>
-          </p>
-        </article>
-      </div>
+  <!-- Project ---------------------------------------------------------- -->
+  <section class="project" id="projects">
+    <h2 class="heading">Azure Resume Challenge</h2>
+    <div class="project-text">
+      <p class="when"><time datetime="2022-04">Apr 2022</time></p>
+      <p>
+        A Cloud Guru's challenge caught my eye while I was studying for the
+        AZ-900, and it turned out to be the right way to put everything I'd
+        learned into one working thing. The first version of this site was
+        built for it; today the page is served by GitHub Pages, but it
+        started here.
+      </p>
+      <ul class="bullets">
+        <li><strong>Frontend</strong>: static HTML and CSS hosted in Azure Blob Storage and delivered through Azure CDN.</li>
+        <li><strong>Backend</strong>: a serverless HTTP-triggered Azure Function.</li>
+        <li><strong>Visitor counter</strong>: the Function read and incremented a count stored in Azure Cosmos DB.</li>
+        <li><strong>Delivery</strong>: GitHub Actions deployed on every push, with separate triggers for the frontend and backend.</li>
+      </ul>
+      <p><a href="https://github.com/computedocean/Website" target="_blank" rel="noopener">Source on GitHub</a></p>
     </div>
+
+    <!-- Live architecture of this very page -->
+    <figure class="stack" aria-labelledby="stack-title">
+      <figcaption id="stack-title" class="stack-title">
+        <span>How this page is served today</span>
+        <span class="stack-status"><i aria-hidden="true"></i>live</span>
+      </figcaption>
+
+      <svg class="stack-svg" viewBox="0 0 440 250" role="img" aria-label="Diagram: your browser loads this page from GitHub Pages, and GoatCounter records the visit.">
+        <defs>
+          <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M0,0 L8,4 L0,8 z" fill="currentColor"/>
+          </marker>
+        </defs>
+        <g class="edges" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M104,72 H196" marker-end="url(#arrow)"/>
+          <path d="M78,100 V152 Q78,178 104,178 H196" marker-end="url(#arrow)"/>
+        </g>
+        <g class="node">
+          <rect x="12" y="44" width="92" height="56" rx="4"/>
+          <text x="58" y="66" text-anchor="middle">Your</text>
+          <text x="58" y="84" text-anchor="middle">browser</text>
+        </g>
+        <g class="node">
+          <rect x="198" y="44" width="230" height="56" rx="4"/>
+          <text x="313" y="66" text-anchor="middle">GitHub Pages</text>
+          <text x="313" y="84" text-anchor="middle" class="sub">this HTML, built from main</text>
+        </g>
+        <g class="node node-accent">
+          <rect x="198" y="150" width="230" height="56" rx="4"/>
+          <text x="313" y="172" text-anchor="middle">GoatCounter</text>
+          <text x="313" y="190" text-anchor="middle" class="sub">records the visit, no cookies</text>
+        </g>
+        <circle class="packet p1" r="4"/>
+        <circle class="packet p2" r="4"/>
+        <text x="12" y="238" class="footnote">redeployed by GitHub Pages on every push to main</text>
+      </svg>
+
+      <!-- Set data-goatcounter to your GoatCounter site code (the part before .goatcounter.com). -->
+      <p class="visits" data-goatcounter="dallman" hidden>
+        <span id="counter">—</span> visits so far
+      </p>
+    </figure>
   </section>
 
   <!-- Contact ---------------------------------------------------------- -->
-  <section class="section" id="contact">
-    <div class="wrap section-grid">
-      <h2>Contact</h2>
-      <div class="section-body contact">
-        <p class="contact-lede">
-          Open to systems and cloud administration roles. The fastest way to
-          reach me is email.
-        </p>
-        <a class="contact-email" href="mailto:dallman.michael@gmail.com">dallman.michael@gmail.com</a>
-        <p class="contact-place">San Antonio, Texas</p>
-      </div>
-    </div>
+  <section class="contact" id="contact">
+    <h2 class="heading">Open to systems and cloud administration roles.</h2>
+    <p class="context">The fastest way to reach me is email. I'm in San Antonio, Texas.</p>
+    <p class="action"><a class="contact-email" href="mailto:dallman.michael@gmail.com">dallman.michael@gmail.com</a></p>
   </section>
 
 </main>
 
 <footer class="footer">
-  <div class="wrap footer-inner">
-    <p>© <span id="year">2026</span> Michael Dallman</p>
-    <ul class="footer-links">
-      <li><a href="https://github.com/computedocean" rel="me noopener" target="_blank">GitHub</a></li>
-      <li><a href="https://www.linkedin.com/in/michael-dallman-21b22355/" rel="me noopener" target="_blank">LinkedIn</a></li>
-      <li><a href="#top">Back to top</a></li>
-    </ul>
-  </div>
+  <p>© <span id="year">2026</span> Michael Dallman</p>
+  <ul class="footer-links">
+    <li><a href="https://github.com/computedocean" rel="me noopener" target="_blank">GitHub</a></li>
+    <li><a href="https://www.linkedin.com/in/michael-dallman-21b22355/" rel="me noopener" target="_blank">LinkedIn</a></li>
+    <li><a href="#top">Back to top</a></li>
+  </ul>
 </footer>
 
+<script src="js/menu.js" defer></script>
 <script src="js/site.js" defer></script>
 </body>
 </html>
